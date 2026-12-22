@@ -9,7 +9,7 @@ The purpose of this repository is to practise C programming, strengthen problem-
 | Exercise | Description |
 |---|---|
 | [Dynamic Array](dynamic-array/) | A dynamically resizable array implemented using heap allocation. |
-| Linked List | *Coming soon* |
+| [Linked List](linked-list/) | A singly linked list with head and tail pointers, and list size. |
 | Stack | *Coming soon* |
 | Queue | *Coming soon* |
 
