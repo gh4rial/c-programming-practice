@@ -61,17 +61,18 @@ Insertion and removal at the head are O(1). Appending is also O(1) because the l
 
 # Building and Running
 
-Requires GCC or another C11-compatible compiler.
+Requires GCC or another C11-compatible compiler and Make.
 
 ```bash
-gcc -std=c11 -Wall -Wextra -Wpedantic -g linked_list.c -o linked_list
-./linked_list
+make
+./exe/linked_list_test
 ```
 
 On Windows:
 
 ```powershell
-.\linked_list.exe
+mingw32-make
+.\exe\linked_list_test.exe
 ```
 
 ## Testing

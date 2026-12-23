@@ -61,17 +61,18 @@ Functions that can fail return `false`; successful operations return `true`.
 
 ## Building and Running
 
-Requires GCC or another C11-compatible compiler.
+Requires GCC or another C11-compatible compiler and Make.
 
 ```bash
-gcc -std=c11 -Wall -Wextra -Wpedantic -g dynamic_array.c -o dynamic_array
-./dynamic_array
+make
+./exe/dynamic_array_test
 ```
 
 On Windows:
 
 ```powershell
-.\dynamic_array.exe
+mingw32-make
+.\exe\dynamic_array_test.exe
 ```
 
 ## Testing
