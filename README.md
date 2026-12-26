@@ -12,6 +12,7 @@ The purpose of this repository is to practise C programming, strengthen problem-
 | [Linked List](linked-list/) | A singly linked list with head and tail pointers, and list size. |
 | [Stack](stack/) | A stack backed by either a dynamic array or a linked list. |
 | [Queue](queue/) | A queue backed by either a circular array or a linked list. |
+| [Hash Table](hash-table/) | A chaining, resizeable hash table that maps strings to long values. |
 
 ## Building
 
